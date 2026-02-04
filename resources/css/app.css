@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+/* Força o tema claro, ignorando preferências do sistema */
+:root {
+    color-scheme: light;
+}
+
+html {
+    color-scheme: light !important;
+}
+
+body {
+    color-scheme: light !important;
+    background-color: white;
+    color: black;
+}
+
+/* Força tema claro em todos os componentes PrimeVue */
+html.light-mode-only,
+html.light-mode-only *,
+[data-pc-section],
+.p-component,
+.p-inputtext,
+.p-autocomplete,
+.p-button,
+.p-dropdown,
+.p-calendar,
+.p-inputnumber,
+.p-textarea,
+.p-checkbox,
+.p-radiobutton,
+.p-selectbutton,
+.p-togglebutton,
+.p-slider,
+.p-rating,
+.p-colorpicker,
+.p-cascadeselect,
+.p-multiselect,
+.p-chips,
+.p-listbox,
+.p-treeselect,
+.p-password,
+.p-editor,
+.p-inputmask,
+.p-inputswitch,
+.p-fileupload,
+.p-breadcrumb,
+.p-contextmenu,
+.p-dock,
+.p-megamenu,
+.p-menu,
+.p-menubar,
+.p-panelmenu,
+.p-slidemenu,
+.p-steps,
+.p-tabmenu,
+.p-tieredmenu,
+.p-toolbar,
+.p-accordion,
+.p-card,
+.p-divider,
+.p-fieldset,
+.p-panel,
+.p-scrollpanel,
+.p-splitter,
+.p-tabview,
+.p-toolbar,
+.p-dialog,
+.p-overlaypanel,
+.p-sidebar,
+.p-tooltip,
+.p-toast,
+.p-confirmdialog,
+.p-datatable,
+.p-dataview,
+.p-orderlist,
+.p-organizationchart,
+.p-paginator,
+.p-picklist,
+.p-treetable,
+.p-timeline,
+.p-tree,
+.p-carousel,
+.p-galleria,
+.p-image,
+.p-avatar,
+.p-avatargroup,
+.p-badge,
+.p-chip,
+.p-inplace,
+.p-progressbar,
+.p-skeleton,
+.p-tag,
+.p-terminal,
+.p-blockui,
+.p-inlinemessage,
+.p-message,
+.p-toast,
+.p-progressspinner,
+.p-ripple {
+    color-scheme: light !important;
+}
+
+/* Remove qualquer estilo de modo escuro do PrimeVue */
+html:not(.p-dark):not(.dark) *,
+html.light-mode-only * {
+    --p-surface-0: #ffffff !important;
+    --p-surface-50: #fafafa !important;
+    --p-surface-100: #f5f5f5 !important;
+    --p-surface-200: #eeeeee !important;
+    --p-surface-300: #e0e0e0 !important;
+    --p-surface-400: #bdbdbd !important;
+    --p-surface-500: #9e9e9e !important;
+    --p-surface-600: #757575 !important;
+    --p-surface-700: #616161 !important;
+    --p-surface-800: #424242 !important;
+    --p-surface-900: #212121 !important;
+    --p-surface-950: #0a0a0a !important;
+    --p-text-color: #212121 !important;
+    --p-text-muted-color: #757575 !important;
+    --p-primary-color: #3b82f6 !important;
+    --p-primary-contrast-color: #ffffff !important;
+    --p-border-color: #e0e0e0 !important;
+}
+
+/* Garante que inputs e componentes não tenham fundo escuro */
+.p-inputtext,
+.p-autocomplete-input,
+.p-autocomplete-multiple-container,
+.p-dropdown,
+.p-multiselect,
+.p-calendar input,
+.p-inputnumber input,
+.p-textarea,
+.p-chips-multiple-container,
+.p-listbox,
+.p-treeselect,
+.p-password input {
+    background-color: #ffffff !important;
+    color: #212121 !important;
+    border-color: #e0e0e0 !important;
+}
